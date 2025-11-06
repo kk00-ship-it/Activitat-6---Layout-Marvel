@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+.anton-regular {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-variation-settings:
+    "wdth" 100;
+}
+body{
+    margin-bottom: 20px;
+}
+
+header{
+    background-color: black;
+    width: 50%;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.logo{
+    height: 50px;
+    display: block;
+    margin: auto;
+}
+
+.main1{
+    display: block;
+    width: 50%;
+    background-color: black;
+    margin-inline:auto;
+    margin-top: 10px;
+    padding-bottom: 15px;
+}
+
+.title{
+    font-family: "Roboto", sans-serif;
+    display: block;
+    width: 90px;
+    margin-inline: auto;
+    padding-top:20px ;
+    color: yellow;
+    font-size: 110%;
+    font-weight: 500;   
+}
+
+.portada{
+    height: 525px;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.title2{
+    color: white;
+    font-family: "Anton", sans-serif;
+    font-size: 165%;
+    letter-spacing: 4px;
+    text-align: center;
+    display: block;
+    width: 90%;
+    margin-inline: auto;
+}
+
+.info{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 72%;
+    line-height: 1.9;
+    text-align: center;
+    display: block;
+    width: 85%;
+    margin-inline: auto;
+    margin-top: 15px;
+}
+
+.title3{
+    color: aliceblue;
+    display: block;
+    margin-inline: auto;
+    width: 20%;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+
+.button1{
+    display: block;
+    margin-inline: auto;
+    text-align: center;
+    width: 40%;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    padding: 7px;
+    color: white;
+    background-color: rgb(172, 27, 34);
+    border: 2px solid rgba(188, 132, 81);
+}
+
+.button2{
+    display: block;
+    margin-inline: auto;
+    text-decoration: none;
+    text-align: center;
+    width: 40%;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    padding: 7px;
+    margin-top: 20px;
+    color: white;
+    background-color: rgb(174, 27, 34);
+    border: 2px solid rgba(188, 132, 81);
+}
+
+.sep{
+    display: block;
+    margin-inline: auto;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 35px;
+    height: 26px;
+}
+
+.title4{
+    color: white;
+    font-family: "Anton", sans-serif;
+    font-size: 165%;
+    letter-spacing: 4px;
+    text-align: center;
+    display: block;
+    width: 90%;
+    margin-inline: auto;
+}
+
+.film{
+    height: 340px;
+    display: block;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.info2{
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 72%;
+    line-height: 1.9;
+    text-align: center;
+    display: block;
+    width: 85%;
+    margin-inline: auto;
+    margin-top: 15px;
+}
+
+.button3{
+    display: block;
+    margin-inline: auto;
+    text-decoration: none;
+    text-align: center;
+    width: 40%;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    padding: 7px;
+    margin-top: 20px;
+    color: white;
+    background-color: rgb(164, 29, 36);
+    border: 2px solid rgba(188, 132, 81);
+}
+
+.grid_container{
+    display: grid;
+    grid-template-columns: 120px 110px 107px 107px 110px;
+    justify-content: center;
+    margin-inline: auto;
+    width: 68%;
+    margin-top: 20px;
+}
+
+.c2,.c3,.c4,.c5{
+    border-left: 1px solid white;
+}
+
+.grid_container img{
+    height: 40px;
+    padding-left: 3px;
+}
+
+.info-footer1,.info-footer2,.info-footer3{
+    font-family: "Roboto", sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: 60%;
+    font-weight: 400;
+    display: block;
+    width: 50%;
+    margin-inline: auto;
+    margin-top: 9px;
+    text-align: justify;
+}
+
